@@ -1,0 +1,48 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2025 HoneyESP Contributors
+menu "HoneyESP"
+
+config HESP_WIFI_SSID
+    string "Wi-Fi SSID"
+    default "YOUR_SSID"
+
+config HESP_WIFI_PASS
+    string "Wi-Fi Password"
+    default "YOUR_PASS"
+
+config HESP_UPLINK_UDP
+    bool "Enable UDP telemetry uplink"
+    default y
+
+config HESP_UPLINK_ADDR
+    string "Telemetry UDP collector IP"
+    default "192.168.1.10"
+
+config HESP_UPLINK_PORT
+    int "Telemetry UDP collector port"
+    range 1 65535
+    default 5514
+
+config HESP_INCLUDE_RAW_IP
+    bool "Include raw client IPs in telemetry (privacy!)"
+    default n
+
+config HESP_ROTATE_HOURS
+    int "Honeytoken rotation period (hours)"
+    range 1 168
+    default 24
+
+config HESP_PORT_HTTP
+    int "HTTP port"
+    default 8080
+config HESP_PORT_BANNER
+    int "TCP banner (telnet-like) port"
+    default 2323
+config HESP_PORT_MQTT
+    int "MQTT stub port"
+    default 1883
+config HESP_PORT_COAP
+    int "CoAP UDP port"
+    default 5683
+
+endmenu

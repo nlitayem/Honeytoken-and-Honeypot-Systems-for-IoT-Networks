@@ -1,0 +1,17 @@
+# SPDX-License-Identifier: MIT
+# Build artifacts
+build/
+sdkconfig
+sdkconfig.old
+.sdkconfig*
+.pytest_cache/
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
